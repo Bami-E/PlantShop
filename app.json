@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "cohort3",
-    "slug": "cohort3",
+    "name": "plantshop",
+    "slug": "plantshop",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "cohort3",
+    "icon": "./assets/images/logo1.png",
+    "scheme": "plantshop",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
